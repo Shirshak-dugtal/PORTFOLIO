@@ -1,0 +1,18 @@
+{
+  "title": "Sessions Marketplace",
+  "description": "A full-stack session booking platform where teachers can create and manage online classes while students can discover, enroll, and manage their bookings.",
+  "techStack": [
+    "React.js",
+    "Django",
+    "Python",
+    "MinIO",
+    "Docker",
+    "Nginx",
+    "PostgreSQL"
+  ],
+  "thumbnail": "/images/projects/sessions-marketplace/thumbnail.png",
+  "githubUrl": "https://github.com/Shirshak-dugtal/session-management",
+  "year": "2026",
+  "order": 1,
+  "featured": true
+}

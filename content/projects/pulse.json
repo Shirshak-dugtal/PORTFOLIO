@@ -1,0 +1,11 @@
+{
+  "title": "Pulse",
+  "description": "A realtime observability dashboard that turns millions of noisy events into a signal teams can act on.",
+  "techStack": ["React", "TypeScript", "D3.js", "WebSockets"],
+  "thumbnail": "/images/projects/pulse.jpg",
+  "liveUrl": "https://pulse.app",
+  "githubUrl": "https://github.com/sorenvale/pulse",
+  "year": "2025",
+  "order": 3,
+  "featured": false
+}

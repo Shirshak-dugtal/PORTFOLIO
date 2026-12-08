@@ -1,0 +1,21 @@
+{
+  "title": "SageSensei AI",
+  "description": "An AI-powered conversational platform featuring real-time messaging, secure authentication, and automated LLM workflows to deliver intelligent, seamless chat experiences.",
+  "techStack": [
+    "React.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "Hasura GraphQL",
+    "Nhost",
+    "PostgreSQL",
+    "n8n",
+    "OpenRouter",
+    "JWT Authentication"
+  ],
+  "thumbnail": "/images/projects/sage-sensei-ai/thumbnail.png",
+  "liveUrl": "https://app.netlify.com/projects/kirito-ai/",
+  "githubUrl": "https://github.com/Shirshak-dugtal/sage-sensei-ai",
+  "year": "2025",
+  "order": 2,
+  "featured": false
+}

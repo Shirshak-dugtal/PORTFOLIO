@@ -1,0 +1,11 @@
+{
+  "title": "Monolith",
+  "description": "A restrained digital home for a Copenhagen architecture practice, built around light, scale and silence.",
+  "techStack": ["Next.js", "Tailwind CSS", "Keystatic", "Vercel"],
+  "thumbnail": "/images/projects/monolith.jpg",
+  "liveUrl": "https://monolith-arkitektur.dk",
+  "githubUrl": null,
+  "year": "2025",
+  "order": 2,
+  "featured": true
+}

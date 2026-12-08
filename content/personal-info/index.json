@@ -1,0 +1,66 @@
+{
+  "name": "SHIRSHAK SINGH DUGTAL",
+  "role": "Full Stack & Generative AI Developer",
+  "headline": "I build intelligent, scalable web applications that turn complex ideas into seamless digital experiences.",
+  "bio": "I'm a Full Stack Developer and Generative AI enthusiast passionate about building intelligent, scalable, and user-focused applications. I specialize in React, Next.js, Node.js, Python, and modern AI technologies, including LangChain, LangGraph, RAG, and LLM integration.\n\nFrom developing interactive web experiences to building AI-powered agents and automation workflows, I enjoy transforming complex problems into practical solutions. I'm constantly exploring emerging technologies, contributing to meaningful projects, and improving my skills as a software engineer.",
+  "location": "Delhi NCR, India",
+  "email": "Shirshakdugtal08@gmail.com",
+  "availability": "Available for select projects — 2027",
+  "socials": [
+    {
+      "platform": "github",
+      "label": "GitHub",
+      "url": "https://github.com/Shirshak-dugtal"
+    },
+    {
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/shirshak-dugtal-164b0b297/"
+    },
+    {
+      "platform": "x",
+      "label": "X / Twitter",
+      "url": "https://x.com/dugtal_shirshak"
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "GSAP",
+    "Three.js",
+    "Tailwind CSS",
+    "Figma",
+    "PostgreSQL",
+    "Vercel",
+    "Express.js",
+    "Python",
+    "Flask",
+    "GraphQL",
+    "REST API",
+    "C++",
+    "LangChain",
+    "LangGraph",
+    "RAG",
+    "Prompt Engineering",
+    "OpenRouter",
+    "MongoDB ",
+    "PostgreSQL ",
+    "FAISS ",
+    "ChromaDB ",
+    "Hasura ",
+    "git ",
+    " Docker ",
+    "n8n"
+  ],
+  "resume": [
+    {
+      "kind": "experience",
+      "title": "post llm intern",
+      "organization": "Ethara AI",
+      "period": "feb - 2026 to may -2026"
+    }
+  ],
+  "resumeFile": "/resume/resumeFile.pdf"
+}
